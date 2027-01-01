@@ -1,0 +1,3 @@
+[submodule "thirdparty/PKZLib"]
+	path = thirdparty/PKZLib
+	url = https://github.com/Graine25/PKZLib.git

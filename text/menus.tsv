@@ -1,0 +1,813 @@
+# The menus of the 2.0 update. package	table	tableName	string	line	crc	begin	end	text
+# Some lines are not translated yet. They say cyka, and a TODO stands over each of them.
+2028	0	ReeotAchievements	0	0	9CD7E3C8	0	-1	Бравый боец
+2028	0	ReeotAchievements	1	0	C941319A	0	-1	Акт 1 пройден на любой сложности
+2028	0	ReeotAchievements	2	0	9FFF1B36	0	-1	Пройдите акт 1 на любой сложности
+2028	0	ReeotAchievements	3	0	75E90CB3	0	-1	10 G
+2028	0	ReeotAchievements	4	0	578B306D	0	-1	Упорный герой
+2028	0	ReeotAchievements	5	0	021DE23F	0	-1	Акт 2 пройден на любой сложности
+2028	0	ReeotAchievements	6	0	53551BA8	0	-1	Пройдите акт 2 на любой сложности
+2028	0	ReeotAchievements	7	0	D39E0707	0	-1	25 G
+2028	0	ReeotAchievements	8	0	A6DD82B8	0	-1	Бесстрашный искатель приключений
+2028	0	ReeotAchievements	9	0	F34B50EA	0	-1	Акт 3 пройден на любой сложности
+2028	0	ReeotAchievements	10	0	8A750904	0	-1	Пройдите акт 3 на любой сложности
+2028	0	ReeotAchievements	11	0	25D677EE	0	-1	50 G
+2028	0	ReeotAchievements	12	0	6D81511D	0	-1	Без страха и упрёка
+2028	0	ReeotAchievements	13	0	3817834F	0	-1	Все уровни пройдены на сложности «Нормально»
+2028	0	ReeotAchievements	14	0	46DF099A	0	-1	Пройдите все уровни на сложности «Нормально»
+2028	0	ReeotAchievements	15	0	83A17C5A	0	-1	25 G
+2028	0	ReeotAchievements	16	0	ECF90B61	0	-1	Хозяин положения
+2028	0	ReeotAchievements	17	0	B96FD933	0	-1	Все уровни пройдены на сложности «Сложно»
+2028	0	ReeotAchievements	18	0	4EEB06F2	0	-1	Пройдите все уровни на сложности «Сложно»
+2028	0	ReeotAchievements	19	0	DA933917	0	-1	50 G
+2028	0	ReeotAchievements	20	0	27A5D8C4	0	-1	Победитель Анти-Венома
+2028	0	ReeotAchievements	21	0	72330A96	0	-1	Анти-Веном побеждён на любой сложности
+2028	0	ReeotAchievements	22	0	8241066C	0	-1	Победите Анти-Венома на любой сложности
+2028	0	ReeotAchievements	23	0	7CE432A3	0	-1	10 G
+2028	0	ReeotAchievements	24	0	A131AA6A	0	-1	Укротитель кошек
+2028	0	ReeotAchievements	25	0	F4A77838	0	-1	Чёрная кошка побеждена на любой сложности
+2028	0	ReeotAchievements	26	0	0CCE018F	0	-1	Победите Чёрную кошку на любой сложности
+2028	0	ReeotAchievements	27	0	4D0C283E	0	-1	10 G
+2028	0	ReeotAchievements	28	0	6A6D79CF	0	-1	Гроза чудовищ
+2028	0	ReeotAchievements	29	0	3FFBAB9D	0	-1	Зверство побеждено на любой сложности
+2028	0	ReeotAchievements	30	0	C0640111	0	-1	Победите Зверство на любой сложности
+2028	0	ReeotAchievements	31	0	EB7B238A	0	-1	25 G
+2028	0	ReeotAchievements	32	0	77684977	0	-1	Босс боссов
+2028	0	ReeotAchievements	33	0	22FE9B25	0	-1	Глава Алькемакс побеждён на любой сложности
+2028	0	ReeotAchievements	34	0	CAA10808	0	-1	Победите главу Алькемакс на любой сложности
+2028	0	ReeotAchievements	35	0	2EDC1D04	0	-1	25 G
+2028	0	ReeotAchievements	36	0	BC349AD2	0	-1	Везение Паркера
+2028	0	ReeotAchievements	37	0	E9A24880	0	-1	Человек-паук был повержен
+2028	0	ReeotAchievements	38	0	060B0896	0	-1	Человек-паук повержен
+2028	0	ReeotAchievements	39	0	88AB16B0	0	-1	10 G
+2028	0	ReeotAchievements	40	0	3AA0E87C	0	-1	Вестник рока
+2028	0	ReeotAchievements	41	0	6F363A2E	0	-1	Предвидена гибель Человека-паука
+2028	0	ReeotAchievements	42	0	88840F75	0	-1	Предвидьте гибель Человека-паука
+2028	0	ReeotAchievements	43	0	B9430C2D	0	-1	10 G
+2028	0	ReeotAchievements	44	0	F1FC3BD9	0	-1	Гроза роботов
+2028	0	ReeotAchievements	45	0	A46AE98B	0	-1	Прототип боевого робота стёрт из реальности
+2028	0	ReeotAchievements	46	0	442E0FEB	0	-1	Сотрите прототип боевого робота из реальности
+2028	0	ReeotAchievements	47	0	1F340799	0	-1	10 G
+2028	0	ReeotAchievements	48	0	00AA890C	0	-1	Опасный маршрут
+2028	0	ReeotAchievements	49	0	553C5B5E	0	-1	Достигнут 66-й этаж
+2028	0	ReeotAchievements	50	0	9D0E1D47	0	-1	Доберитесь до 66-го этажа
+2028	0	ReeotAchievements	51	0	E97C7770	0	-1	10 G
+2028	0	ReeotAchievements	52	0	CBF65AA9	0	-1	Предотвращённая катастрофа
+2028	0	ReeotAchievements	53	0	9E6088FB	0	-1	Будущее спасено от превращения в радиоактивную пустошь
+2028	0	ReeotAchievements	54	0	51A41DD9	0	-1	Спасите будущее от превращения в радиоактивную пустошь
+2028	0	ReeotAchievements	55	0	4F0B7CC4	0	-1	10 G
+2028	0	ReeotAchievements	56	0	DD1111FC	0	-1	Атомный собиратель
+2028	0	ReeotAchievements	57	0	8887C3AE	0	-1	Собраны все три атомные батареи
+2028	0	ReeotAchievements	58	0	77663A37	0	-1	Соберите все три атомные батареи
+2028	0	ReeotAchievements	59	0	541C3EF4	0	-1	10 G
+2028	0	ReeotAchievements	60	0	164DC259	0	-1	Архивариус
+2028	0	ReeotAchievements	61	0	43DB100B	0	-1	Получен доступ к компьютеру закрытых архивов
+2028	0	ReeotAchievements	62	0	BBCC3AA9	0	-1	Получите доступ к компьютеру закрытых архивов
+2028	0	ReeotAchievements	63	0	F26B3540	0	-1	10 G
+2028	0	ReeotAchievements	64	0	90D9B0F7	0	-1	Нарушитель
+2028	0	ReeotAchievements	65	0	C54F62A5	0	-1	Получен доступ в закрытый сектор будущего
+2028	0	ReeotAchievements	66	0	35433D4A	0	-1	Получите доступ в закрытый сектор будущего
+2028	0	ReeotAchievements	67	0	C3832FDD	0	-1	10 G
+2028	0	ReeotAchievements	68	0	5B856352	0	-1	Знаток данных
+2028	0	ReeotAchievements	69	0	0E13B100	0	-1	Проанализированы все модули данных
+2028	0	ReeotAchievements	70	0	F9E93DD4	0	-1	Проанализируйте все модули данных
+2028	0	ReeotAchievements	71	0	65F42469	0	-1	10 G
+2028	0	ReeotAchievements	72	0	468053EA	0	-1	Повелитель чудовищ
+2028	0	ReeotAchievements	73	0	131681B8	0	-1	Все три образца ДНК взяты у оглушённого Зверства
+2028	0	ReeotAchievements	74	0	F32C34CD	0	-1	Возьмите все три образца ДНК у оглушённого Зверства
+2028	0	ReeotAchievements	75	0	A0531AE7	0	-1	10 G
+2028	0	ReeotAchievements	76	0	8DDC804F	0	-1	Царь печи!
+2028	0	ReeotAchievements	77	0	D84A521D	0	-1	Печь разогнана до максимальной мощности
+2028	0	ReeotAchievements	78	0	3F863453	0	-1	Разгоните печь до максимальной мощности
+2028	0	ReeotAchievements	79	0	06241153	0	-1	10 G
+2028	0	ReeotAchievements	80	0	0B48F2E1	0	-1	Лихой взломщик
+2028	0	ReeotAchievements	81	0	5EDE20B3	0	-1	Телепортация обратно в Алькемакс с ключом
+2028	0	ReeotAchievements	82	0	B10933B0	0	-1	Телепортируйтесь обратно в Алькемакс с ключом
+2028	0	ReeotAchievements	83	0	37CC0BCE	0	-1	10 G
+2028	0	ReeotAchievements	84	0	C0142144	0	-1	Джекпот, тигр!
+2028	0	ReeotAchievements	85	0	9582F316	0	-1	Мэри Джейн спасена
+2028	0	ReeotAchievements	86	0	7DA3332E	0	-1	Спасите Мэри Джейн
+2028	0	ReeotAchievements	87	0	91BB007A	0	-1	10 G
+2028	0	ReeotAchievements	88	0	31429391	0	-1	Первая сотня
+2028	0	ReeotAchievements	89	0	64D441C3	0	-1	Побеждено 100 врагов
+2028	0	ReeotAchievements	90	0	A4832182	0	-1	Победите 100 врагов
+2028	0	ReeotAchievements	91	0	67F37093	0	-1	10 G
+2028	0	ReeotAchievements	92	0	FA1E4034	0	-1	Паучий кулак
+2028	0	ReeotAchievements	93	0	AF889266	0	-1	Побеждено 500 врагов
+2028	0	ReeotAchievements	94	0	6829211C	0	-1	Победите 500 врагов
+2028	0	ReeotAchievements	95	0	C1847B27	0	-1	25 G
+2028	0	ReeotAchievements	96	0	7B661A48	0	-1	Золотоискатель
+2028	0	ReeotAchievements	97	0	2EF0C81A	0	-1	Паутина испытаний: получены все золотые медали главы
+2028	0	ReeotAchievements	98	0	601D2E74	0	-1	Паутина испытаний: получите все золотые медали главы
+2028	0	ReeotAchievements	99	0	98B63E6A	0	-1	10 G
+2028	0	ReeotAchievements	100	0	B03AC9ED	0	-1	Мастер медалей
+2028	0	ReeotAchievements	101	0	E5AC1BBF	0	-1	Паутина испытаний: получены все золотые медали акта
+2028	0	ReeotAchievements	102	0	ACB72EEA	0	-1	Паутина испытаний: получите все золотые медали акта
+2028	0	ReeotAchievements	103	0	3EC135DE	0	-1	25 G
+2028	0	ReeotAchievements	104	0	36AEBB43	0	-1	Перфекционист
+2028	0	ReeotAchievements	105	0	63386911	0	-1	Паутина испытаний: получены все золотые медали
+2028	0	ReeotAchievements	106	0	22382909	0	-1	Паутина испытаний: получите все золотые медали
+2028	0	ReeotAchievements	107	0	0F292F43	0	-1	50 G
+2028	0	ReeotAchievements	108	0	FDF268E6	0	-1	Ловец пауков
+2028	0	ReeotAchievements	109	0	A864BAB4	0	-1	Найдена четверть золотых пауков
+2028	0	ReeotAchievements	110	0	EE922997	0	-1	Найдите четверть золотых пауков
+2028	0	ReeotAchievements	111	0	A95E24F7	0	-1	10 G
+2028	0	ReeotAchievements	112	0	E0F7585E	0	-1	Искатель пауков
+2028	0	ReeotAchievements	113	0	B5618A0C	0	-1	Найдена половина золотых пауков
+2028	0	ReeotAchievements	114	0	E457208E	0	-1	Найдите половину золотых пауков
+2028	0	ReeotAchievements	115	0	6CF91A79	0	-1	25 G
+2028	0	ReeotAchievements	116	0	2BAB8BFB	0	-1	Коллекционер пауков
+2028	0	ReeotAchievements	117	0	7E3D59A9	0	-1	Найдены все золотые пауки
+2028	0	ReeotAchievements	118	0	28FD2010	0	-1	Найдите всех золотых пауков
+2028	0	ReeotAchievements	119	0	CA8E11CD	0	-1	50 G
+2028	0	ReeotAchievements	120	0	AD3FF955	0	-1	По максимуму!
+2028	0	ReeotAchievements	121	0	F8A92B07	0	-1	Куплены все боевые улучшения
+2028	0	ReeotAchievements	122	0	A67227F3	0	-1	Купите все боевые улучшения
+2028	0	ReeotAchievements	123	0	FB660B50	0	-1	50 G
+2028	0	ReeotAchievements	124	0	66632AF0	0	-1	Золотой стандарт
+2028	0	ReeotAchievements	125	0	33F5F8A2	0	-1	Куплены все улучшения героя
+2028	0	ReeotAchievements	126	0	6AD8276D	0	-1	Купите все улучшения героя
+2028	0	ReeotAchievements	127	0	5D1100E4	0	-1	50 G
+2028	0	ReeotAchievements	128	0	97359825	0	-1	Гардероб героя
+2028	0	ReeotAchievements	129	0	C2A34A77	0	-1	Получены все альтернативные костюмы
+2028	0	ReeotAchievements	130	0	B3F835C1	0	-1	Получите все альтернативные костюмы
+2028	0	ReeotAchievements	131	0	AB59700D	0	-1	25 G
+2028	0	ReeotAchievements	132	0	5C694B80	0	-1	Свежие новости!
+2028	0	ReeotAchievements	133	0	09FF99D2	0	-1	Собраны все газеты
+2028	0	ReeotAchievements	134	0	7F52355F	0	-1	Соберите все газеты
+2028	0	ReeotAchievements	135	0	0D2E7BB9	0	-1	25 G
+2028	0	ReeotAchievements	136	0	8D2E6AA1	0	-1	Неуловимый призрак
+2028	0	ReeotAchievements	137	0	D8B8B8F3	0	-1	Ускоренный двойник уберёг от 100 атак
+2028	0	ReeotAchievements	138	0	BFA4E1A5	0	-1	Избегите 100 атак с помощью ускоренного двойника
+2028	0	ReeotAchievements	139	0	41962CC6	0	-1	10 G
+2028	0	ReeotAchievements	140	0	4672B904	0	-1	Мастер уклонения
+2028	0	ReeotAchievements	141	0	13E46B56	0	-1	Гиперчутьё уберегло от 100 атак
+2028	0	ReeotAchievements	142	0	730EE13B	0	-1	Уклонитесь от 100 атак с помощью гиперчутья
+2028	0	ReeotAchievements	143	0	E7E12772	0	-1	10 G
+2028	0	ReeotAchievements	144	0	C0E6CBAA	0	-1	Яростный боец
+2028	0	ReeotAchievements	145	0	957019F8	0	-1	Проведена серия из 50 ударов
+2028	0	ReeotAchievements	146	0	FD81E6D8	0	-1	Проведите серию из 50 ударов
+2028	0	ReeotAchievements	147	0	D6093DEF	0	-1	10 G
+2028	0	ReeotAchievements	148	0	0BBA180F	0	-1	Герой сотни ударов
+2028	0	ReeotAchievements	149	0	5E2CCA5D	0	-1	Проведена серия из 100 ударов
+2028	0	ReeotAchievements	150	0	312BE646	0	-1	Проведите серию из 100 ударов
+2028	0	ReeotAchievements	151	0	707E365B	0	-1	25 G
+2028	0	ReeotAchievements	152	0	16BF28B7	0	-1	Бесконечная серия
+2028	0	ReeotAchievements	153	0	4329FAE5	0	-1	Проведена серия из 200 ударов
+2028	0	ReeotAchievements	154	0	3BEEEF5F	0	-1	Проведите серию из 200 ударов
+2028	0	ReeotAchievements	155	0	B5D908D5	0	-1	50 G
+2028	0	ReeotAchievements	156	0	617DE8CC	0	-1	Фантастические пятьсот
+2028	0	ReeotAchievements	157	0	34EB3A9E	0	-1	Собрано 500 фрагментов сфер
+2028	0	ReeotAchievements	158	0	6C41FA10	0	-1	Соберите 500 фрагментов сфер
+2028	0	ReeotAchievements	159	0	727962A1	0	-1	10 G
+2028	0	ReeotAchievements	160	0	AA213B69	0	-1	Тысяча фрагментов
+2028	0	ReeotAchievements	161	0	FFB7E93B	0	-1	Собрано 1000 фрагментов сфер
+2028	0	ReeotAchievements	162	0	A0EBFA8E	0	-1	Соберите 1000 фрагментов сфер
+2028	0	ReeotAchievements	163	0	D40E6915	0	-1	25 G
+2028	0	ReeotAchievements	164	0	2B596115	0	-1	Прирождённый коллекционер
+2028	0	ReeotAchievements	165	0	7ECFB347	0	-1	Собрано 2000 фрагментов сфер
+2028	0	ReeotAchievements	166	0	A8DFF5E6	0	-1	Соберите 2000 фрагментов сфер
+2028	0	ReeotAchievements	167	0	8D3C2C58	0	-1	50 G
+2028	0	ReeotAchievements	168	0	E005B2B0	0	-1	Выживший
+2028	0	ReeotAchievements	169	0	B59360E2	0	-1	Сеанс 3 или позже пройден без единой гибели
+2028	0	ReeotAchievements	170	0	6475F578	0	-1	Пройдите сеанс 3 или позже, ни разу не погибнув
+2028	0	ReeotAchievements	171	0	2B4B27EC	0	-1	10 G
+2028	0	ReeotAchievements	172	0	6691C01E	0	-1	На полном ходу
+2028	0	ReeotAchievements	173	0	3307124C	0	-1	Участок свободного падения пройден на ускорении от начала до конца
+2028	0	ReeotAchievements	174	0	EAFAF29B	0	-1	Пройдите участок свободного падения, ускоряясь всё время
+2028	0	ReeotAchievements	175	0	1AA33D71	0	-1	10 G
+2028	0	ReeotAchievements	176	0	B0C82303	0	-1	Мастер на все атаки
+2028	0	ReeotAchievements	177	0	E55EF151	0	-1	Проведено по 3 атаки из захвата каждого вида
+2028	0	ReeotAchievements	178	0	2C95FB1C	0	-1	Проведите по 3 атаки из захвата каждого вида
+2028	0	ReeotAchievements	179	0	7973084B	0	-1	25 G
+2028	0	ReeotAchievements	180	0	7B94F0A6	0	-1	Воздушный боец
+2028	0	ReeotAchievements	181	0	2E0222F4	0	-1	Проведено по 3 воздушные атаки каждого вида
+2028	0	ReeotAchievements	182	0	E03FFB82	0	-1	Проведите по 3 воздушные атаки каждого вида
+2028	0	ReeotAchievements	183	0	DF0403FF	0	-1	25 G
+2028	0	ReeotAchievements	184	0	FD008208	0	-1	Молотобоец
+2028	0	ReeotAchievements	185	0	A896505A	0	-1	Круговой удар и паутинный молот нанесли урон по 10 раз каждый
+2028	0	ReeotAchievements	186	0	6EB0FC61	0	-1	Нанесите урон круговым ударом и паутинным молотом по 10 раз каждым
+2028	0	ReeotAchievements	187	0	EEEC1962	0	-1	25 G
+2028	0	ReeotAchievements	188	0	B89C6757	0	-1	Неизвестно
+2028	0	ReeotAchievements	189	0	ED0AB505	0	-1	Это достижение скрыто, пока вы его не получите.
+# TODO
+2028	0	ReeotAchievements	190	0	2646F4CE	0	-1	cyka
+2028	0	ReeotAchievements	191	0	E3F024B0	0	-1	Paзблoкиpoвaнo
+# TODO
+2028	0	ReeotAchievements	192	0	C3884BD9	0	-1	Зaблoкиpoвaнo
+# TODO
+2028	0	ReeotAchievements	193	0	DBB95F66	0	-1	cyka
+2029	0	ReeotMenu	0	0	308D17E3	0	-1	Видео
+2029	0	ReeotMenu	1	0	24C02E6E	0	-1	Графика
+2029	0	ReeotMenu	2	0	C2E25AEE	0	-1	ЗВУК
+2029	0	ReeotMenu	3	0	2F12FF8F	0	-1	ВИДЕО
+2029	0	ReeotMenu	4	0	535CA932	0	-1	ГРАФИКА
+2029	0	ReeotMenu	5	0	275E87AC	0	-1	ИГРА
+2029	0	ReeotMenu	6	0	E1207679	0	-1	УПРАВЛЕНИЕ
+2029	0	ReeotMenu	7	0	40C363FB	0	-1	Моды
+2029	0	ReeotMenu	8	0	E3FF7E28	0	-1	МОДЫ
+# TODO
+2029	0	ReeotMenu	9	0	A00E3B87	0	-1	cyka \\MENUOPT2\\ cyka
+2029	0	ReeotMenu	10	0	2762C6E6	0	-1	Открыт проводник...
+2029	0	ReeotMenu	11	0	74327DD6	0	-1	Добавление...
+# TODO
+2029	0	ReeotMenu	12	0	126CC65E	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	13	0	50EA73A6	0	-1	cyka \\MENUSELECT\\ cyka
+# TODO
+2029	0	ReeotMenu	14	0	C8C7347C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	15	0	FF92D8D1	0	-1	cyka
+2029	0	ReeotMenu	16	0	9ACCB58A	0	-1	Клавиатура
+# TODO
+2029	0	ReeotMenu	17	0	79F1B1F5	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	18	0	1A916E3F	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	19	0	98E0CB72	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	20	0	8A530D81	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	21	0	F30281D7	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	22	0	B686E16D	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	23	0	BE69ADE5	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	24	0	3E8BFB6B	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	25	0	DDE01F35	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	26	0	B2B89E23	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	27	0	30C93B6E	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	28	0	36F2DBFB	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	29	0	3E1D9773	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	30	0	841CA4A0	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	31	0	024C29C1	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	32	0	9514A0F0	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	33	0	1924B7E7	0	-1	cyka
+2029	0	ReeotMenu	34	0	10BFA38E	0	-1	Пayчьe чyтьё
+# TODO
+2029	0	ReeotMenu	35	0	705A117B	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	36	0	7CE391D9	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	37	0	1A7BE68A	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	38	0	C1C0CA89	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	39	0	5B02980F	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	40	0	A3D43DF7	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	41	0	C54C4AA4	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	42	0	1DC9F0EA	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	43	0	BCECB5ED	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	44	0	521C5F51	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	45	0	D06DFA1C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	46	0	AED787DF	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	47	0	2CA62292	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	48	0	92D921CC	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	49	0	71B2C592	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	50	0	E93524ED	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	51	0	0A5EC0B3	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	52	0	D6D051E2	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	53	0	7A834781	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	54	0	AEFB0821	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	55	0	A61444A9	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	56	0	59D24E8C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	57	0	DA8DFB5C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	58	0	A68106FB	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	59	0	E26790DD	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	60	0	F57E7591	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	61	0	7D388225	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	62	0	285749C2	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	63	0	4ECF3E91	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	64	0	4BF1B7BD	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	65	0	EDD70567	0	-1	Heт
+# TODO
+2029	0	ReeotMenu	66	0	ABD2A0F8	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	67	0	5A6F5110	0	-1	\\MENUSELECT\\ cyka    \\MENUBACK\\ cyka    \\MENUOPT2\\ cyka
+2029	0	ReeotMenu	68	0	4585CCD5	0	-1	ऀ
+2029	0	ReeotMenu	69	0	3282FC43	0	-1	ँ
+2029	0	ReeotMenu	70	0	AB8BADF9	0	-1	ं
+2029	0	ReeotMenu	71	0	DC8C9D6F	0	-1	ः
+2029	0	ReeotMenu	72	0	42E808CC	0	-1	ऄ
+2029	0	ReeotMenu	73	0	35EF385A	0	-1	अ
+2029	0	ReeotMenu	74	0	ACE669E0	0	-1	आ
+2029	0	ReeotMenu	75	0	DBE15976	0	-1	इ
+2029	0	ReeotMenu	76	0	4B5E44E7	0	-1	ई
+2029	0	ReeotMenu	77	0	3C597471	0	-1	उ
+2029	0	ReeotMenu	78	0	62878D7F	0	-1	ऊ
+2029	0	ReeotMenu	79	0	FB8EDCC5	0	-1	ऋ
+2029	0	ReeotMenu	80	0	E295ED84	0	-1	छ
+2029	0	ReeotMenu	81	0	7CF17827	0	-1	ञ
+2029	0	ReeotMenu	82	0	8C89EC53	0	-1	ऌ
+2029	0	ReeotMenu	83	0	12ED79F0	0	-1	ऍ
+2029	0	ReeotMenu	84	0	60EE9309	0	-1	਀
+2029	0	ReeotMenu	85	0	17E9A39F	0	-1	ਁ
+2029	0	ReeotMenu	86	0	8EE0F225	0	-1	ਂ
+2029	0	ReeotMenu	87	0	F9E7C2B3	0	-1	ਃ
+2029	0	ReeotMenu	88	0	67835710	0	-1	਄
+2029	0	ReeotMenu	89	0	10846786	0	-1	ਅ
+2029	0	ReeotMenu	90	0	898D363C	0	-1	ਆ
+2029	0	ReeotMenu	91	0	FE8A06AA	0	-1	ਇ
+2029	0	ReeotMenu	92	0	6E351B3B	0	-1	ਈ
+2029	0	ReeotMenu	93	0	19322BAD	0	-1	ਉ
+2029	0	ReeotMenu	94	0	47ECD2A3	0	-1	ਊ
+2029	0	ReeotMenu	95	0	DEE58319	0	-1	਋
+2029	0	ReeotMenu	96	0	C7FEB258	0	-1	ਛ
+2029	0	ReeotMenu	97	0	599A27FB	0	-1	ਞ
+2029	0	ReeotMenu	98	0	79F5A248	0	-1	ਐ
+2029	0	ReeotMenu	99	0	0EF292DE	0	-1	਑
+2029	0	ReeotMenu	100	0	58B99B23	0	-1	਑+ਐ
+2029	0	ReeotMenu	101	0	9096077D	0	-1	ਖ
+2029	0	ReeotMenu	102	0	E79137EB	0	-1	ਗ
+2029	0	ReeotMenu	103	0	772E2A7A	0	-1	ਘ
+2029	0	ReeotMenu	104	0	00291AEC	0	-1	ਙ
+2029	0	ReeotMenu	105	0	5EF7E3E2	0	-1	ਚ
+2029	0	ReeotMenu	106	0	B0F982CE	0	-1	ਜ
+2029	0	ReeotMenu	107	0	2E9D176D	0	-1	ਝ
+2029	0	ReeotMenu	108	0	C29D1C4B	0	-1	̀
+2029	0	ReeotMenu	109	0	B59A2CDD	0	-1	́
+2029	0	ReeotMenu	110	0	2C937D67	0	-1	̂
+2029	0	ReeotMenu	111	0	5B944DF1	0	-1	̃
+2029	0	ReeotMenu	112	0	C5F0D852	0	-1	̄
+2029	0	ReeotMenu	113	0	B2F7E8C4	0	-1	̅
+2029	0	ReeotMenu	114	0	2BFEB97E	0	-1	̆
+2029	0	ReeotMenu	115	0	5CF989E8	0	-1	̇
+2029	0	ReeotMenu	116	0	CC469479	0	-1	̈
+2029	0	ReeotMenu	117	0	BB41A4EF	0	-1	̉
+2029	0	ReeotMenu	118	0	E59F5DE1	0	-1	̊
+2029	0	ReeotMenu	119	0	7C960C5B	0	-1	̋
+2029	0	ReeotMenu	120	0	658D3D1A	0	-1	̛
+2029	0	ReeotMenu	121	0	FBE9A8B9	0	-1	̞
+2029	0	ReeotMenu	122	0	DB862D0A	0	-1	̐
+2029	0	ReeotMenu	123	0	AC811D9C	0	-1	̑
+2029	0	ReeotMenu	124	0	CA0E7731	0	-1	̑+̐
+2029	0	ReeotMenu	125	0	32E5883F	0	-1	̖
+2029	0	ReeotMenu	126	0	45E2B8A9	0	-1	̗
+2029	0	ReeotMenu	127	0	D55DA538	0	-1	̘
+2029	0	ReeotMenu	128	0	A25A95AE	0	-1	̙
+2029	0	ReeotMenu	129	0	FC846CA0	0	-1	̚
+2029	0	ReeotMenu	130	0	128A0D8C	0	-1	̜
+2029	0	ReeotMenu	131	0	8CEE982F	0	-1	̝
+2029	0	ReeotMenu	132	0	5BF3398D	0	-1	औ
+2029	0	ReeotMenu	133	0	2CF4091B	0	-1	क
+2029	0	ReeotMenu	134	0	B5FD58A1	0	-1	ख
+2029	0	ReeotMenu	135	0	C2FA6837	0	-1	ग
+2029	0	ReeotMenu	136	0	524575A6	0	-1	घ
+2029	0	ReeotMenu	137	0	25424530	0	-1	ङ
+2029	0	ReeotMenu	138	0	7B9CBC3E	0	-1	च
+2029	0	ReeotMenu	139	0	9592DD12	0	-1	ज
+2029	0	ReeotMenu	140	0	627FE3C9	0	-1	Полный экран
+2029	0	ReeotMenu	141	0	BF37256E	0	-1	Разрешение
+2029	0	ReeotMenu	142	0	F584EE3D	0	-1	Масштаб рендера
+2029	0	ReeotMenu	143	0	79492A7E	0	-1	Соотношение сторон
+2029	0	ReeotMenu	144	0	A41D03AD	0	-1	Верт. синхронизация
+2029	0	ReeotMenu	145	0	9B92FC07	0	-1	Яркость
+2029	0	ReeotMenu	146	0	A201101D	0	-1	Контраст
+2029	0	ReeotMenu	147	0	68CE876C	0	-1	Насыщенность
+2029	0	ReeotMenu	148	0	DD811BC8	0	-1	Гамма
+2029	0	ReeotMenu	149	0	A5950D19	0	-1	Предустановка качества
+# TODO
+2029	0	ReeotMenu	150	0	081DFA83	0	-1	cyka
+2029	0	ReeotMenu	151	0	6865A928	0	-1	Анизотропная фильтрация
+2029	0	ReeotMenu	152	0	8B5A95A2	0	-1	Разрешение теней
+2029	0	ReeotMenu	153	0	C4BA3129	0	-1	Поле зрения
+2029	0	ReeotMenu	154	0	DF0FB6A2	0	-1	Свечение
+2029	0	ReeotMenu	155	0	DA89F523	0	-1	Глубина резкости
+2029	0	ReeotMenu	156	0	26A84BB3	0	-1	Размытие в движении
+2029	0	ReeotMenu	157	0	A702D873	0	-1	Зернистость плёнки
+2029	0	ReeotMenu	158	0	B08F428E	0	-1	Цветокоррекция
+2029	0	ReeotMenu	159	0	9E20F847	0	-1	Вкл.
+2029	0	ReeotMenu	160	0	6D4275EB	0	-1	Выкл.
+2029	0	ReeotMenu	161	0	859FD0C0	0	-1	Авто
+2029	0	ReeotMenu	162	0	D4765009	0	-1	Низкое
+2029	0	ReeotMenu	163	0	80E77A12	0	-1	Среднее
+2029	0	ReeotMenu	164	0	1220116F	0	-1	Высокое
+2029	0	ReeotMenu	165	0	0F2586A0	0	-1	Ultra
+# TODO
+2029	0	ReeotMenu	166	0	118306DB	0	-1	Игра на весь экран или в окне, которое можно двигать и менять в размере.
+# TODO
+2029	0	ReeotMenu	167	0	CCCBC07C	0	-1	Разрешение, в котором игра рисует кадр в полноэкранном режиме. «Родное» — собственные 1120x632 консоли, умноженные на масштаб рендера. В окне кадр рисуется в высоте, которую предлагает дисплей, и растягивается по окну.
+# TODO
+2029	0	ReeotMenu	168	0	5C14266F	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	169	0	FC858A6E	0	-1	Форма кадра в полноэкранном режиме. Шире 16:9 показывает больше по бокам, а не растягивает. В окне кадр следует за окном.
+# TODO
+2029	0	ReeotMenu	170	0	0D8DCBFF	0	-1	Ждёт дисплей перед показом кадра: убирает разрывы и ограничивает частоту частотой дисплея.
+# TODO
+# TODO
+2029	0	ReeotMenu	171	0	E86E1915	0	-1	Осветляет или затемняет весь кадр. Применяется в конце, поверх собственной кривой игры.
+2029	0	ReeotMenu	172	0	3E152468	0	-1	Растягивает или сжимает картинку вокруг среднего серого.
+2029	0	ReeotMenu	173	0	1B32627E	0	-1	Сила цветов: 0% — чёрно-белое, 100% — как в игре.
+# TODO
+2029	0	ReeotMenu	174	0	7411D39A	0	-1	Кривая между тёмным и светлым, до собственной кривой консоли.
+# TODO
+2029	0	ReeotMenu	175	0	2059AD09	0	-1	Задаёт сглаживание, анизотропную фильтрацию, разрешение теней и фильтр масштабирования разом. Любое из них, изменённое вручную, делает предустановку «Своей».
+# TODO
+2029	0	ReeotMenu	176	0	152F2647	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	177	0	1B994C3A	0	-1	Сохраняет полы и стены резкими под острыми углами. Почти бесплатно на современной видеокарте.
+# TODO
+2029	0	ReeotMenu	178	0	7890180F	0	-1	Размер каждой карты теней. «Авто» следует за разрешением рендера; фиксированные размеры меняют резкость на память.
+# TODO
+2029	0	ReeotMenu	179	0	7B255697	0	-1	Расширяет или сужает камеру. 100% — как в игре.
+# TODO
+2029	0	ReeotMenu	180	0	769F7EF0	0	-1	Свечение вокруг яркого света. «Выкл.» сохраняет тональную кривую игры.
+# TODO
+2029	0	ReeotMenu	181	0	6516929D	0	-1	Размывает то, на чём камера не сфокусирована, включая малую глубину резкости в роликах.
+# TODO
+2029	0	ReeotMenu	182	0	D562C61E	0	-1	Смазывает быстрое движение — камеры и того, что она видит.
+# TODO
+2029	0	ReeotMenu	183	0	D4FE3D61	0	-1	Мелкое зерно по всему кадру.
+2029	0	ReeotMenu	184	0	382F8C7D	0	-1	Собственная цветокоррекция игры. «Выкл.» показывает кадр без неё.
+2029	0	ReeotMenu	185	0	FEA4C2BD	0	-1	Громкость эффектов
+2029	0	ReeotMenu	186	0	FEA2C98E	0	-1	Громкость речи
+2029	0	ReeotMenu	187	0	ACBC8E0B	0	-1	Громкость музыки
+2029	0	ReeotMenu	188	0	F18B418F	0	-1	Субтитры
+2029	0	ReeotMenu	189	0	E903CEC0	0	-1	Вибрация
+2029	0	ReeotMenu	190	0	FB2E946D	0	-1	Камера: ось Y
+2029	0	ReeotMenu	191	0	8C29A4FB	0	-1	Камера: ось X
+2029	0	ReeotMenu	192	0	4049234A	0	-1	Уведомления о достижениях
+# TODO
+2029	0	ReeotMenu	193	0	7AA87CDA	0	-1	cyka
+2029	0	ReeotMenu	194	0	57D5AB49	0	-1	Значки кнопок
+2029	0	ReeotMenu	195	0	B2F28350	0	-1	Клавиатура и мышь
+2029	0	ReeotMenu	196	0	EC0BDF51	0	-1	Чувствительность мыши
+2029	0	ReeotMenu	197	0	52FC83B0	0	-1	Ввод в фоне
+2029	0	ReeotMenu	198	0	9B02337D	0	-1	Xbox
+2029	0	ReeotMenu	199	0	1FCEFD7C	0	-1	PlayStation
+2029	0	ReeotMenu	200	0	297D74BD	0	-1	Switch
+2029	0	ReeotMenu	201	0	6075C88E	0	-1	Steam
+2029	0	ReeotMenu	202	0	4888A7FA	0	-1	Клавиатура
+2029	0	ReeotMenu	203	0	D178D008	0	-1	Показывает сказанное текстом.
+2029	0	ReeotMenu	204	0	C9F05F47	0	-1	Вибрация геймпада.
+2029	0	ReeotMenu	205	0	673AA018	0	-1	При инверсии камера опускается, когда стик идёт вверх.
+2029	0	ReeotMenu	206	0	103D908E	0	-1	При инверсии камера поворачивается влево, когда стик идёт вправо.
+2029	0	ReeotMenu	207	0	F36DDFD1	0	-1	Показывает уведомление, когда открыто достижение. «Выкл.» сохраняет достижение, но без всплывающего окна.
+# TODO
+2029	0	ReeotMenu	208	0	5E947FB2	0	-1	cyka
+2029	0	ReeotMenu	209	0	D2190B59	0	-1	Кнопки какого геймпада показывать в подсказках. «Авто» следует за устройством в руках: кнопки геймпада или назначенные клавиши на клавиатуре.
+# TODO
+2029	0	ReeotMenu	210	0	0D6DE4EE	0	-1	Клавиатура вместо геймпада, мышь вместо правого стика.
+# TODO
+2029	0	ReeotMenu	211	0	AE8D6AA9	0	-1	Насколько поворачивается камера от движения мыши, пока включены клавиатура и мышь. Мышь управляет камерой только в полноэкранном режиме; в окне указатель свободен.
+2029	0	ReeotMenu	212	0	66D11799	0	-1	Продолжает читать геймпад, пока активно другое окно.
+2029	0	ReeotMenu	213	0	D5975BA0	0	-1	Язык
+# TODO
+2029	0	ReeotMenu	214	0	4D3E9808	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	215	0	72129784	0	-1	cyka
+2029	0	ReeotMenu	216	0	1CE92E7E	0	-1	Italiano
+# TODO
+2029	0	ReeotMenu	217	0	C3F770C1	0	-1	cyka
+2029	0	ReeotMenu	218	0	2E38F4D1	0	-1	Español
+2029	0	ReeotMenu	219	0	49836FD5	0	-1	Язык текста и — где он есть в игре — речи. «Авто» следует за языком Windows. Читается при запуске игры.
+2029	0	ReeotMenu	220	0	6D90EDA2	0	-1	Вступает в силу после перезапуска.
+2029	0	ReeotMenu	221	0	ACDAE9CB	0	-1	Перезапустить сейчас?
+2029	0	ReeotMenu	222	0	3F9A7903	0	-1	Часть этих настроек вступает в силу после перезапуска. Перезапустить игру сейчас?
+# TODO
+2029	0	ReeotMenu	223	0	91459133	0	-1	Экран
+# TODO
+2029	0	ReeotMenu	224	0	271924A0	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	225	0	42EFF859	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	226	0	3CE68251	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	227	0	BCEC720C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	228	0	07C480A6	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	229	0	F0CE4D2C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	230	0	579190F5	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	231	0	77620172	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	232	0	88F15924	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	233	0	FB0DBC36	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	234	0	AA89A17D	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	235	0	22296F8E	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	236	0	D58DBEF5	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	237	0	49998A80	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	238	0	1BF8B42A	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	239	0	87EC805F	0	-1	cyka
+2029	0	ReeotMenu	240	0	8F7F7A7C	0	-1	Дальность теней
+# TODO
+2029	0	ReeotMenu	241	0	CC32AF15	0	-1	Как далеко отбрасываются тени, кратно тому, что просит уровень. Дальше — та же карта на большей площади.
+# TODO
+2029	0	ReeotMenu	242	0	C1B395A7	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	243	0	E58F96CF	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	244	0	37013EA6	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	245	0	BFA1F055	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	246	0	EA96E205	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	247	0	4202F7DD	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	248	0	B4D61F25	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	249	0	F79BCA4C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	250	0	83417FCC	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	251	0	C1C7CA34	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	252	0	A21A3031	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	253	0	51D0BD9C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	254	0	5E56AFD7	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	255	0	D6F66124	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	256	0	114986C1	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	257	0	62B563D3	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	258	0	E6EFD302	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	259	0	15255EAF	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	260	0	5C58B8A5	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	261	0	7864BBCD	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	262	0	8D5827AF	0	-1	Громкость звуковых эффектов.
+# TODO
+2029	0	ReeotMenu	263	0	5636DC56	0	-1	Громкость диалогов.
+2029	0	ReeotMenu	264	0	04289BD3	0	-1	Громкость музыки.
+2029	0	ReeotMenu	265	0	9BF5AA72	0	-1	Режим отладки
+# TODO
+2029	0	ReeotMenu	266	0	E8094F60	0	-1	Открывает с главного экрана собственный выбор уровней разработчиков вместо обычного. B возвращает на главный экран.
+# TODO
+2029	0	ReeotMenu	267	0	6DB680C8	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	268	0	4D45114F	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	269	0	90FC80B0	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	270	0	38689568	0	-1	cyka
+2029	0	ReeotMenu	271	0	1ED9B9B7	0	-1	Вкл.
+2029	0	ReeotMenu	272	0	D64CB4BF	0	-1	Выкл.
+2029	0	ReeotMenu	273	0	B310293E	0	-1	Своё
+# TODO
+2029	0	ReeotMenu	274	0	F1D23C5E	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	275	0	E48E57EA	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	276	0	8D0D7883	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	277	0	DBBDE90F	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	278	0	3A3809C2	0	-1	cyka
+2029	0	ReeotMenu	279	0	BDB7760F	0	-1	SMAA
+2029	0	ReeotMenu	280	0	4CD83CAC	0	-1	GRTI
+2029	0	ReeotMenu	281	0	457D111B	0	-1	FSR
+2029	0	ReeotMenu	282	0	71BB731E	0	-1	DLAA
+2029	0	ReeotMenu	283	0	4C5DD860	0	-1	Выкл.
+2029	0	ReeotMenu	284	0	FCBAC854	0	-1	1x
+2029	0	ReeotMenu	285	0	6121B92F	0	-1	1.5x
+2029	0	ReeotMenu	286	0	65B399EE	0	-1	2x
+2029	0	ReeotMenu	287	0	12B4A978	0	-1	3x
+2029	0	ReeotMenu	288	0	8CD03CDB	0	-1	4x
+2029	0	ReeotMenu	289	0	856670F0	0	-1	8x
+2029	0	ReeotMenu	290	0	71425531	0	-1	16x
+2029	0	ReeotMenu	291	0	EC52286E	0	-1	Обычная
+2029	0	ReeotMenu	292	0	B514A6D6	0	-1	Инверсия
+2029	0	ReeotMenu	293	0	4A2523DA	0	-1	Обычная
+2029	0	ReeotMenu	294	0	7E487573	0	-1	Инверсия
+2029	0	ReeotMenu	295	0	9E224FE6	0	-1	Билинейный
+2029	0	ReeotMenu	296	0	9A8E9DC1	0	-1	Бикубический
+2029	0	ReeotMenu	297	0	F2D8ED29	0	-1	Ланцош
+# TODO
+2029	0	ReeotMenu	298	0	BBAF3BB3	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	299	0	4865B61E	0	-1	cyka
+2029	0	ReeotMenu	300	0	65EA4966	0	-1	ऎ
+2029	0	ReeotMenu	301	0	8B08B8DD	0	-1	Вкл.
+2029	0	ReeotMenu	302	0	7D8D27F1	0	-1	Выкл.
+# TODO
+2029	0	ReeotMenu	303	0	1A78D32E	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	304	0	4AF85A93	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	305	0	22B18F2D	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	306	0	037696A8	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	307	0	97C4EC61	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	308	0	66EC9F54	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	309	0	6E70298B	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	310	0	0D591DF3	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	311	0	8442DDFC	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	312	0	3CDF9D89	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	313	0	954F55DB	0	-1	cyka \\MENUSELECT\\ cyka
+# TODO
+2029	0	ReeotMenu	314	0	BA3CC5F7	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	315	0	05942C3E	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	316	0	CDF1DFEF	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	317	0	67B985E2	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	318	0	144560F0	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	319	0	D9890AA1	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	320	0	C4BBD665	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	321	0	1405F217	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	322	0	BC91E7CF	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	323	0	B35923AB	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	324	0	896A1340	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	325	0	A95FB7DB	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	326	0	3642FCB7	0	-1	\\MENUSELECT\\ cyka    \\MENUOPT1\\ cyka    \\MENUOPT2\\ cyka    \\MENUBACK\\ cyka
+# TODO
+2029	0	ReeotMenu	327	0	5A36D75C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	328	0	6A82B5D6	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	329	0	9289943B	0	-1	\\MENUSELECT\\ cyka    \\MENUBACK\\ cyka    \\MENUOPT2\\ cyka    \\MENUOPT1\\ cyka
+# TODO
+2029	0	ReeotMenu	330	0	F50AE0C3	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	331	0	06C06D6E	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	332	0	23EE3B71	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	333	0	031DAAF6	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	334	0	F822C16C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	335	0	9D1BAD77	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	336	0	8CB169CE	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	337	0	3024C0E4	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	338	0	E822BA7C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	339	0	1F9E7D15	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	340	0	0CDD9928	0	-1	cyka
+2029	0	ReeotMenu	341	0	EC4765D4	0	-1	Язык
+# TODO
+2029	0	ReeotMenu	342	0	7DFA7282	0	-1	ЗBУК
+# TODO
+2029	0	ReeotMenu	343	0	5C2C8426	0	-1	ПPOЧEE
+# TODO
+2029	0	ReeotMenu	344	0	D5A78B19	0	-1	\\MENUSELECT\\ cyka    \\MENUBACK\\ cyka    \\MENUOPT2\\ cyka    \\MENUOPT1\\ cyka
+# TODO
+2029	0	ReeotMenu	345	0	879ACC89	0	-1	\\MENUSELECT\\ cyka    \\MENUBACK\\ cyka    \\MENUOPT2\\ cyka    \\MENUOPT1\\ cyka
+# TODO
+2029	0	ReeotMenu	346	0	A919A937	0	-1	\\MENUSELECT\\ cyka    \\MENUBACK\\ cyka    \\MENUOPT2\\ cyka
+# TODO
+2029	0	ReeotMenu	347	0	A290B8AD	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	348	0	B47959BA	0	-1	ГAЛEPEЯ
+# TODO
+2029	0	ReeotMenu	349	0	05E5FC79	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	350	0	BC2198EF	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	351	0	A03CAB9E	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	352	0	09AC63CC	0	-1	cyka \\MENUSELECT\\ cyka
+# TODO
+2029	0	ReeotMenu	353	0	6BAB25E7	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	354	0	77A473F6	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	355	0	56722173	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	356	0	6AFEC141	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	357	0	176B4139	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	358	0	245CBA16	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	359	0	DCEEAA20	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	360	0	7E1F82D0	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	361	0	DB55F1FD	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	362	0	B7B2D902	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	363	0	7C37321B	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	364	0	0BE55B21	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	365	0	CA00FF29	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	366	0	B11550C7	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	367	0	AC278C03	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	368	0	12A950B3	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	369	0	0F9B8C77	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	370	0	8BA00109	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	371	0	9692DDCD	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	372	0	220DDF1C	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	373	0	5A11E167	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	374	0	9CF2FBFF	0	-1	cyka
+# TODO
+2029	0	ReeotMenu	375	0	EFD9A581	0	-1	cyka
+2030	0	ReeotUI	0	0	8C0839CC	0	-1	Выйти из игры
+2030	0	ReeotUI	1	0	662B3A3B	0	-1	Выйти из игры?
+2030	0	ReeotUI	2	0	748B03F2	0	-1	Вернуться на рабочий стол?
+2030	0	ReeotUI	3	0	D7A930C7	0	-1	Выйти в меню
+2030	0	ReeotUI	4	0	2E8B64E8	0	-1	Вернуться на рабочий стол.
+2030	0	ReeotUI	5	0	65A4AF87	0	-1	Покинуть игру?
+2030	0	ReeotUI	6	0	4DFCB370	0	-1	Вы вернётесь на рабочий стол.
+2030	0	ReeotUI	7	0	71118B7E	0	-1	Да
+2030	0	ReeotUI	8	0	4A32EAB9	0	-1	Нет
+2030	0	ReeotUI	9	0	FACE6CCB	0	-1	\\MENUBACK\\ Выйти из игры
+2030	0	ReeotUI	10	0	6B28B0BD	0	-1	Вы открыли костюмы из Shattered Dimensions! Загляните в галерею бонусов, чтобы их надеть.
+2030	0	ReeotUI	11	0	BAC5C581	0	-1	ДОСТИЖЕНИЯ
+# TODO
+2030	0	ReeotUI	12	0	303CA119	0	-1	cyka
+# TODO
+2030	0	ReeotUI	13	0	FA8DB9AB	0	-1	cyka
+# TODO
+2030	0	ReeotUI	14	0	AA811A23	0	-1	cyka
+# TODO
+2030	0	ReeotUI	15	0	45DD296C	0	-1	cyka
+# TODO
+2030	0	ReeotUI	16	0	71ACFD2C	0	-1	cyka
+# TODO
+2030	0	ReeotUI	17	0	35718653	0	-1	cyka
+# TODO
+2030	0	ReeotUI	18	0	D3A5F5FD	0	-1	cyka
+# TODO
+2030	0	ReeotUI	19	0	CF6E7E3B	0	-1	cyka
+# TODO
+2030	0	ReeotUI	20	0	B8694EAD	0	-1	cyka
+# TODO
+2030	0	ReeotUI	21	0	21601F17	0	-1	cyka
+# TODO
+2030	0	ReeotUI	22	0	56672F81	0	-1	cyka

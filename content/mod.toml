@@ -1,0 +1,10 @@
+[mod]
+id = "reeot_russian"
+name = "Russian"
+version = "1.0.0"
+author = "Genry, SerJar, CW and Graine25"
+description = "The whole game in Russian: menus, messages, subtitles and achievements"
+api = "2.9"
+kind = "language"
+language = "ru"
+language_name = "Russian"

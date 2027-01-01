@@ -1,0 +1,7 @@
+*.tsv text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.cpp text eol=lf
+*.md text eol=lf
+*.png binary
+*.dds binary
